@@ -981,5 +981,6 @@ Your support and feedback are appreciated!
 **Developed by Shahid Azam**
 
 **Built with ❤️ using Python**
+From others
 
 </p>
